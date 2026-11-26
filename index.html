@@ -1,55 +1,14 @@
-<!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>PLANTOPIA – Your Personal Plant Adventure</title>
-<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css"></head><body>
-
-<nav class="navbar navbar-expand-lg navbar-dark">
- <div class="container">
-  <a class="navbar-brand" href="index.html">🌿 <span>PLANTOPIA</span></a>
-  <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"><span class="navbar-toggler-icon"></span></button>
-  <div class="collapse navbar-collapse" id="mainNav">
-   <ul class="navbar-nav ms-auto">
-    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
-    <li class="nav-item"><a class="nav-link" href="explore.html">Explore</a></li>
-    <li class="nav-item"><a class="nav-link" href="plant-doctor.html">Plant Doctor</a></li>
-    <li class="nav-item"><a class="nav-link" href="growth.html">Growth Journey</a></li>
-    <li class="nav-item"><a class="nav-link" href="my-garden.html">My Garden</a></li>
-    <li class="nav-item"><a class="nav-link" href="tips.html">Tips</a></li>
-    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
-   </ul>
-  </div>
- </div>
-</nav>
-
-<section class="hero"><div class="container">
- <h1>Welcome to Your Little Green World!</h1>
- <p class="lead">Discover the joy of gardening. Learn, grow and nurture your plants, one leaf at a time.</p>
- <div class="row justify-content-center"><div class="col-md-7"><div class="input-group mt-4">
- <input id="homeSearch" class="form-control form-control-lg" placeholder="Search your favourite plant...">
- <button class="btn btn-plant px-4" onclick="searchFromHome()">Search</button></div></div></div>
- <a href="explore.html" class="btn btn-plant btn-lg mt-3">Explore Garden →</a>
-</div></section>
-<section class="container py-5"><h2 class="section-title">🌱 Popular Plants</h2><div class="row g-3" id="popularPlants"></div></section>
-<section class="category-strip"><div class="container"><h2 class="section-title">Explore by Category</h2><div class="row g-3">
-<div class="col-6 col-md-4 col-lg-2"><a class="category-pill d-block text-decoration-none" href="explore.html?category=Indoor">🪴 Indoor Plants</a></div>
-<div class="col-6 col-md-4 col-lg-2"><a class="category-pill d-block text-decoration-none" href="explore.html?category=Outdoor">🌳 Outdoor Plants</a></div>
-<div class="col-6 col-md-4 col-lg-2"><a class="category-pill d-block text-decoration-none" href="explore.html?category=Flowering">🌸 Flowering</a></div>
-<div class="col-6 col-md-4 col-lg-2"><a class="category-pill d-block text-decoration-none" href="explore.html?category=Medicinal">🌿 Medicinal</a></div>
-<div class="col-6 col-md-4 col-lg-2"><a class="category-pill d-block text-decoration-none" href="explore.html?category=Succulent">🌵 Succulents</a></div>
-<div class="col-6 col-md-4 col-lg-2"><a class="category-pill d-block text-decoration-none" href="explore.html?category=Vegetable">🥕 Vegetables</a></div>
-</div></div></section>
-<section class="container py-5"><h2 class="section-title">⭐ Why Plantopia?</h2><div class="row g-3">
-<div class="col-md-3"><div class="feature-card"><div class="feature-icon">🌱</div><h5>Learn to Grow</h5><p class="small-muted">Simple guides to help you grow healthy plants.</p></div></div>
-<div class="col-md-3"><div class="feature-card"><div class="feature-icon">🩺</div><h5>Plant Doctor</h5><p class="small-muted">Find common plant problems and easy solutions.</p></div></div>
-<div class="col-md-3"><div class="feature-card"><div class="feature-icon">📈</div><h5>Track Growth</h5><p class="small-muted">Keep a simple record of plant growth and care.</p></div></div>
-<div class="col-md-3"><div class="feature-card"><div class="feature-icon">🎮</div><h5>Build Your Garden</h5><p class="small-muted">Create and manage your own virtual garden.</p></div></div>
-</div></section>
-
-<footer class="footer"><div class="container text-center">
- <h5 class="mb-1">🌿 PLANTOPIA</h5><p class="mb-2">Grow Your Knowledge. Grow Your Garden.</p>
- <div><a href="explore.html">Explore Plants</a><a href="plant-doctor.html">Plant Doctor</a><a href="my-garden.html">My Garden</a><a href="about.html">About</a></div>
- <small>© 2026 PLANTOPIA. Created as a student project.</small>
-</div></footer>
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-<script src="js/plants.js"></script><script src="js/main.js"></script></body></html>
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Home - Plantopia</title><link rel="stylesheet" href="css/style.css"></head>
+<body><header><a class="logo" href="index.html">Plantopia</a><nav>
+<a href="index.html">Home</a><a href="explore.html">Explore Plants</a><a href="growth.html">Growth Journey</a>
+<a href="plant-doctor.html">Plant Doctor</a><a href="soil-guide.html">Soil Guide</a><a href="my-garden.html">My Garden</a>
+<a href="tips.html">Tips</a><a href="about.html">About</a></nav></header><main class="container">
+<section class="welcome"><div><p>WELCOME TO PLANTOPIA</p><h1>Grow a little happiness every day.</h1>
+<p>A simple website to help beginners learn about plants and gardening.</p><a class="btn" href="explore.html">Explore Plants</a></div>
+<img src="https://images.unsplash.com/photo-1485955900006-10f4d324d411?w=650" alt="Green plant"></section>
+<h2>What can you do here?</h2><div class="cards">
+<div class="card"><h3>Explore Plants</h3><p>Learn about common plants.</p><a href="explore.html">View plants</a></div>
+<div class="card"><h3>Plant Care</h3><p>Read simple plant care tips.</p><a href="soil-guide.html">Read guide</a></div>
+<div class="card"><h3>My Garden</h3><p>Save the plants you have.</p><a href="my-garden.html">Open garden</a></div></div></main><footer>PLANTOPIA | A student gardening website project</footer></body></html>
